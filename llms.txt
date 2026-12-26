@@ -1,0 +1,13 @@
+# Entanglement depth under erasure
+
+Start with README.md. The setting is a choice of two fixed global product projective measurements on fresh n-qubit copies. Erasure removes up to L classical outcomes per shot after the detector sees the record. Masks are visible. The null is all (n−s)-producible states, including mixtures over partitions.
+
+## Routes by question
+
+- Bounded copies and exact quantifiers — science/model.md. For s growing up to n/100, feasibility is equivalent to (L−s/4)/√s staying bounded above. The target is chosen for the test. The impossibility applies to all targets.
+- Laboratory procedure and costs — science/completion.md and verification/completion.py. Distinguish efficient mask completion from validating a target code.
+- Why two settings work — science/cuts.md for orthogonal errors and proof-only logical decoding, science/codes.md for control of all other cuts, science/window.md for the centered Bell-count bound and the one-sided tilt. The exact minimax error profile is not derived.
+- Why more erasures prevent certification — science/converse.md. The simulation includes the mask, uses two potentially different worst-case mechanisms and allows adaptive choices from the same fixed menu.
+- Scientific context — references/RELATED_WORK.md and references/references.bib. Keep depth distinct from fidelity, intactness, source preparation and detector efficiency.
+- Study — learning/BRIDGE.md connects Hein et al. to the proof. learning/MILESTONES.md groups 11 background and 19 narrative questions.
+- Reproduction — verification/README.md and python3 verification/check.py. The finite examples test implications, not the asymptotic conclusion.
